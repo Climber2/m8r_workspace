@@ -1,0 +1,23 @@
+4.2-git	sfmath	workspace/data:	root@whale-master	Tue Aug 12 11:56:48 2025
+
+	x2=1
+	d2=5
+	n2=200
+	o1=0
+	o2=0
+	label1="x1"
+	data_format="native_float"
+	label2="x2"
+	esize=4
+	in="/var/tmp/vel1.rsf@"
+	unit1="m"
+	unit2="m"
+	x1=0
+	d1=5
+	n1=50
+4.2-git	sfcat	workspace/data:	root@whale-master	Tue Aug 12 11:57:24 2025
+
+	data_format="native_float"
+	esize=4
+	in="/var/tmp/vel.rsf@"
+	n1=200
